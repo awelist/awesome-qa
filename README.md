@@ -96,6 +96,7 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 - [Test Automation University](https://testautomationu.applitools.com/) – Free courses on QA and test automation.
 - [Automation Testing Tutorials](https://www.guru99.com/automation-testing.html) – Beginner to advanced tutorials.
 - [Software Testing Material](https://www.softwaretestingmaterial.com/) – Manual, automation, and performance testing guides.
+- [GoodDeal](https://delta-qa.com/playground/) – Free demo store for practising end-to-end test automation, with ready-to-run Playwright, Selenium and Cypress examples.
 
 ## Communities & Conferences
 
