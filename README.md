@@ -96,6 +96,7 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 
 - [Test Automation University](https://testautomationu.applitools.com/) – Free courses on QA and test automation.
 - [Automation Testing Tutorials](https://www.guru99.com/automation-testing.html) – Beginner to advanced tutorials.
+- [FicusRoot Practice Lab](https://ficusroot.us/lab/) – Free practice apps and pages for learning AI software testing, paired with Playwright / Claude Code / MCP video lessons.
 - [Software Testing Material](https://www.softwaretestingmaterial.com/) – Manual, automation, and performance testing guides.
 
 ## Communities & Conferences
