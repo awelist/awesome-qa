@@ -84,6 +84,7 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 - [axe-core](https://github.com/dequelabs/axe-core) - Open-source accessibility testing engine by Deque, the industry standard used by Chrome DevTools and Microsoft.
 - [Google Lighthouse](https://developer.chrome.com/docs/lighthouse/) - Built-in Chrome DevTools auditing for accessibility alongside performance, SEO, and best practices.
 - [Pa11y](https://pa11y.org/) - Command-line accessibility testing tool, ideal for CI/CD pipeline integration and automated workflows.
+- [TestMu AI Accessibility Testing](https://www.testmuai.com/accessibility-testing/) - Scans websites and native iOS and Android apps against WCAG 2.2, and adds accessibility checks to Selenium, Playwright and Cypress tests.
 - [WAVE](https://wave.webaim.org/) - Browser extension providing visual accessibility evaluation with issue icons overlaid on the page.
 
 ## Security Testing
