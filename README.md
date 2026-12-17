@@ -40,6 +40,7 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 - [Jira](https://www.atlassian.com/software/jira) – Widely used issue and project tracking software with testing plugins.
 - [Bugzilla](https://www.bugzilla.org/) – Open-source bug tracking system.
 - [Allure TestOps](https://qameta.io/testops/) – Unified platform for manual and automated test management.
+- [Bot Lookout](https://botlookout.com/) - External QA for customer support AI agents, asking real customer questions and checking answers against the company's own help pages.
 
 ## Manual Testing
 
