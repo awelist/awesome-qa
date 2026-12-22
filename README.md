@@ -75,6 +75,7 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 ## Mobile Testing
 
 - [Appium](https://appium.io/) – Automate native, mobile web, and hybrid applications.
+- [Emuly](https://github.com/codewarnab/emuly) – Open-source Android emulators that run in your own GitHub Codespaces, for manual testing in the browser or testing by coding agents through a CLI and API.
 - [Espresso](https://developer.android.com/training/testing/espresso) – Android UI testing tool.
 - [XCUITest](https://developer.apple.com/documentation/xctest) – Apple’s testing framework for iOS.
 
