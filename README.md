@@ -30,53 +30,53 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 
 ## General Resources
 
-- [Software Testing Help](https://www.softwaretestinghelp.com/) – Tutorials and guidance for various testing approaches.
-- [Ministry of Testing](https://www.ministryoftesting.com/) – Community and resources for all things QA and testing.
-- [TestGuild](https://testguild.com/) – Webinars, podcasts, and articles on test automation and QA.
+- [Software Testing Help](https://www.softwaretestinghelp.com/) — Tutorials and guidance for various testing approaches.
+- [Ministry of Testing](https://www.ministryoftesting.com/) — Community and resources for all things QA and testing.
+- [TestGuild](https://testguild.com/) — Webinars, podcasts, and articles on test automation and QA.
 
 ## QA Tools
 
-- [TestRail](https://www.gurock.com/testrail/) – Test case management tool.
-- [Jira](https://www.atlassian.com/software/jira) – Widely used issue and project tracking software with testing plugins.
-- [Bugzilla](https://www.bugzilla.org/) – Open-source bug tracking system.
-- [Allure TestOps](https://qameta.io/testops/) – Unified platform for manual and automated test management.
+- [TestRail](https://www.gurock.com/testrail/) — Test case management tool.
+- [Jira](https://www.atlassian.com/software/jira) — Widely used issue and project tracking software with testing plugins.
+- [Bugzilla](https://www.bugzilla.org/) — Open-source bug tracking system.
+- [Allure TestOps](https://qameta.io/testops/) — Unified platform for manual and automated test management.
 
 ## Manual Testing
 
-- [TestLink](https://testlink.org/) – Open-source test management tool for manual QA.
-- [qTest Manager](https://www.tricentis.com/products/qtest-test-management) – Centralized test management solution.
+- [TestLink](https://testlink.org/) — Open-source test management tool for manual QA.
+- [qTest Manager](https://www.tricentis.com/products/qtest-test-management) — Centralized test management solution.
 
 ## Automated Testing
 
-- [Selenium](https://www.selenium.dev/) – Web automation across multiple browsers.
-- [Cypress](https://www.cypress.io/) – Modern JavaScript-based E2E testing framework.
-- [Playwright](https://playwright.dev/) – Browser automation tool by Microsoft.
-- [Appium](https://appium.io/) – Cross-platform mobile test automation.
-- [Testence](https://github.com/kiselas/testence) – Agent-assisted Playwright testing with deterministic pytest replay and independent API checks.
+- [Selenium](https://www.selenium.dev/) — Web automation across multiple browsers.
+- [Cypress](https://www.cypress.io/) — Modern JavaScript-based E2E testing framework.
+- [Playwright](https://playwright.dev/) — Browser automation tool by Microsoft.
+- [Appium](https://appium.io/) — Cross-platform mobile test automation.
+- [Testence](https://github.com/kiselas/testence) — Agent-assisted Playwright testing with deterministic pytest replay and independent API checks.
 
 ## Bug Tracking
 
-- [MantisBT](https://www.mantisbt.org/) – Lightweight bug tracking system.
-- [Redmine](https://www.redmine.org/) – Project management with issue tracking features.
-- [YouTrack](https://www.jetbrains.com/youtrack/) – Agile project and issue tracker from JetBrains.
+- [MantisBT](https://www.mantisbt.org/) — Lightweight bug tracking system.
+- [Redmine](https://www.redmine.org/) — Project management with issue tracking features.
+- [YouTrack](https://www.jetbrains.com/youtrack/) — Agile project and issue tracker from JetBrains.
 
 ## Test Case Management
 
-- [PractiTest](https://www.practitest.com/) – End-to-end QA and test case management.
-- [TestLink](https://testlink.org/) – Popular open-source test case tool.
-- [TestLodge](https://www.testlodge.com/) – Simple online test case management.
+- [PractiTest](https://www.practitest.com/) — End-to-end QA and test case management.
+- [TestLink](https://testlink.org/) — Popular open-source test case tool.
+- [TestLodge](https://www.testlodge.com/) — Simple online test case management.
 
 ## Performance Testing
 
-- [JMeter](https://jmeter.apache.org/) – Apache's powerful performance and load testing tool.
-- [k6](https://k6.io/) – Modern developer-centric load testing tool.
-- [Gatling](https://gatling.io/) – Load testing as code for developers and testers.
+- [JMeter](https://jmeter.apache.org/) — Apache's powerful performance and load testing tool.
+- [k6](https://k6.io/) — Modern developer-centric load testing tool.
+- [Gatling](https://gatling.io/) — Load testing as code for developers and testers.
 
 ## Mobile Testing
 
-- [Appium](https://appium.io/) – Automate native, mobile web, and hybrid applications.
-- [Espresso](https://developer.android.com/training/testing/espresso) – Android UI testing tool.
-- [XCUITest](https://developer.apple.com/documentation/xctest) – Apple’s testing framework for iOS.
+- [Appium](https://appium.io/) — Automate native, mobile web, and hybrid applications.
+- [Espresso](https://developer.android.com/training/testing/espresso) — Android UI testing tool.
+- [XCUITest](https://developer.apple.com/documentation/xctest) — Apple’s testing framework for iOS.
 
 ## Web Accessibility Testing
 
@@ -88,23 +88,23 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 
 ## Security Testing
 
-- [OWASP ZAP](https://www.zaproxy.org/) – Web security testing tool.
-- [Burp Suite](https://portswigger.net/burp) – Comprehensive web vulnerability scanner.
-- [Nikto](https://cirt.net/Nikto2) – Open-source web server scanner.
+- [OWASP ZAP](https://www.zaproxy.org/) — Web security testing tool.
+- [Burp Suite](https://portswigger.net/burp) — Comprehensive web vulnerability scanner.
+- [Nikto](https://cirt.net/Nikto2) — Open-source web server scanner.
 
 ## Learning Resources
 
-- [Test Automation University](https://testautomationu.applitools.com/) – Free courses on QA and test automation.
-- [Automation Testing Tutorials](https://www.guru99.com/automation-testing.html) – Beginner to advanced tutorials.
-- [Software Testing Material](https://www.softwaretestingmaterial.com/) – Manual, automation, and performance testing guides.
-- [GoodDeal](https://delta-qa.com/playground/) – Free demo store for practising end-to-end test automation, with ready-to-run Playwright, Selenium and Cypress examples.
+- [Test Automation University](https://testautomationu.applitools.com/) — Free courses on QA and test automation.
+- [Automation Testing Tutorials](https://www.guru99.com/automation-testing.html) — Beginner to advanced tutorials.
+- [Software Testing Material](https://www.softwaretestingmaterial.com/) — Manual, automation, and performance testing guides.
+- [GoodDeal](https://delta-qa.com/playground/) — Free demo store for practising end-to-end test automation, with ready-to-run Playwright, Selenium and Cypress examples.
 
 ## Communities & Conferences
 
-- [Ministry of Testing – Club](https://club.ministryoftesting.com/) – QA-focused discussion forums.
-- [QA at Reddit](https://www.reddit.com/r/QualityAssurance/) – Subreddit for QA professionals.
-- [TestBash](https://www.ministryoftesting.com/events/testbash) – Community-driven testing conference.
-- [Automation Guild](https://testguild.com/automationguild/) – Online conference for test automation engineers.
+- [Ministry of Testing – Club](https://club.ministryoftesting.com/) — QA-focused discussion forums.
+- [QA at Reddit](https://www.reddit.com/r/QualityAssurance/) — Subreddit for QA professionals.
+- [TestBash](https://www.ministryoftesting.com/events/testbash) — Community-driven testing conference.
+- [Automation Guild](https://testguild.com/automationguild/) — Online conference for test automation engineers.
 
 ## Related Awesome Lists
 
