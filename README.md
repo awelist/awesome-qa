@@ -65,6 +65,7 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 - [PractiTest](https://www.practitest.com/) – End-to-end QA and test case management.
 - [TestLink](https://testlink.org/) – Popular open-source test case tool.
 - [TestLodge](https://www.testlodge.com/) – Simple online test case management.
+- [TestMu AI Test Manager](https://www.testmuai.com/test-management/) – Test case management for manual and automated tests, with two-way Jira and Azure DevOps sync.
 
 ## Performance Testing
 
