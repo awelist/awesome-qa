@@ -53,6 +53,7 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 - [Playwright](https://playwright.dev/) – Browser automation tool by Microsoft.
 - [Appium](https://appium.io/) – Cross-platform mobile test automation.
 - [Testence](https://github.com/kiselas/testence) – Agent-assisted Playwright testing with deterministic pytest replay and independent API checks.
+- [Keploy](https://keploy.io/) – Open-source API regression testing tool that records API traffic and generates test cases and dependency mocks.
 
 ## Bug Tracking
 
