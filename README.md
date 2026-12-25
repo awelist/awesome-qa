@@ -98,6 +98,7 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 - [Automation Testing Tutorials](https://www.guru99.com/automation-testing.html) – Beginner to advanced tutorials.
 - [Software Testing Material](https://www.softwaretestingmaterial.com/) – Manual, automation, and performance testing guides.
 - [GoodDeal](https://delta-qa.com/playground/) – Free demo store for practising end-to-end test automation, with ready-to-run Playwright, Selenium and Cypress examples.
+- [CodeKru Tools](https://tools.codekru.com/) – Browser-based courses in Selenium, Playwright and API testing with exercises that run and are checked online; first lessons free.
 
 ## Communities & Conferences
 
