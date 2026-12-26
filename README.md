@@ -99,6 +99,7 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 - [FicusRoot Practice Lab](https://ficusroot.us/lab/) – Free practice apps and pages for learning AI software testing, paired with Playwright / Claude Code / MCP video lessons.
 - [Software Testing Material](https://www.softwaretestingmaterial.com/) – Manual, automation, and performance testing guides.
 - [GoodDeal](https://delta-qa.com/playground/) – Free demo store for practising end-to-end test automation, with ready-to-run Playwright, Selenium and Cypress examples.
+- [CodeKru Tools](https://tools.codekru.com/) – Browser-based courses in Selenium, Playwright and API testing with exercises that run and are checked online; first lessons free.
 
 ## Communities & Conferences
 
