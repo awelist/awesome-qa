@@ -65,6 +65,7 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 - [PractiTest](https://www.practitest.com/) — End-to-end QA and test case management.
 - [TestLink](https://testlink.org/) — Popular open-source test case tool.
 - [TestLodge](https://www.testlodge.com/) — Simple online test case management.
+- [TestMu AI Test Manager](https://www.testmuai.com/test-management/) — Test case management for manual and automated tests, with two-way Jira and Azure DevOps sync.
 
 ## Performance Testing
 
@@ -84,6 +85,7 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 - [axe-core](https://github.com/dequelabs/axe-core) - Open-source accessibility testing engine by Deque, the industry standard used by Chrome DevTools and Microsoft.
 - [Google Lighthouse](https://developer.chrome.com/docs/lighthouse/) - Built-in Chrome DevTools auditing for accessibility alongside performance, SEO, and best practices.
 - [Pa11y](https://pa11y.org/) - Command-line accessibility testing tool, ideal for CI/CD pipeline integration and automated workflows.
+- [TestMu AI Accessibility Testing](https://www.testmuai.com/accessibility-testing/) - Scans websites and native iOS and Android apps against WCAG 2.2, and adds accessibility checks to Selenium, Playwright and Cypress tests.
 - [WAVE](https://wave.webaim.org/) - Browser extension providing visual accessibility evaluation with issue icons overlaid on the page.
 
 ## Security Testing
@@ -96,6 +98,7 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 
 - [Test Automation University](https://testautomationu.applitools.com/) — Free courses on QA and test automation.
 - [Automation Testing Tutorials](https://www.guru99.com/automation-testing.html) — Beginner to advanced tutorials.
+- [FicusRoot Practice Lab](https://ficusroot.us/lab/) — Free practice apps and pages for learning AI software testing, paired with Playwright / Claude Code / MCP video lessons.
 - [Software Testing Material](https://www.softwaretestingmaterial.com/) — Manual, automation, and performance testing guides.
 - [GoodDeal](https://delta-qa.com/playground/) — Free demo store for practising end-to-end test automation, with ready-to-run Playwright, Selenium and Cypress examples.
 
