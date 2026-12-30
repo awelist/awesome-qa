@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of awesome Quality Assurance (QA) tools, frameworks, communities, and resources to help ensure software reliability, performance, and user satisfaction.
 
@@ -51,6 +51,7 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 - [Playwright](https://playwright.dev/) – Browser automation tool by Microsoft.
 - [Appium](https://appium.io/) – Cross-platform mobile test automation.
 - [Testence](https://github.com/kiselas/testence) – Agent-assisted Playwright testing with deterministic pytest replay and independent API checks.
+- [MonkeyTester](https://github.com/monkeytestai/monkeytester) – Playwright-based AI testing tool for exploratory browser testing, evidence-backed bug reports, and replay-based fix verification.
 
 ## Bug Tracking
 
@@ -79,12 +80,12 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 
 ## Web Accessibility Testing
 
-- [Accessibility Insights](https://accessibilityinsights.io/) - Microsoft's free tool for web and Windows accessibility testing with guided assessments.
-- [axe-core](https://github.com/dequelabs/axe-core) - Open-source accessibility testing engine by Deque, the industry standard used by Chrome DevTools and Microsoft.
-- [Google Lighthouse](https://developer.chrome.com/docs/lighthouse/) - Built-in Chrome DevTools auditing for accessibility alongside performance, SEO, and best practices.
-- [Pa11y](https://pa11y.org/) - Command-line accessibility testing tool, ideal for CI/CD pipeline integration and automated workflows.
-- [TestMu AI Accessibility Testing](https://www.testmuai.com/accessibility-testing/) - Scans websites and native iOS and Android apps against WCAG 2.2, and adds accessibility checks to Selenium, Playwright and Cypress tests.
-- [WAVE](https://wave.webaim.org/) - Browser extension providing visual accessibility evaluation with issue icons overlaid on the page.
+- [Accessibility Insights](https://accessibilityinsights.io/) — Microsoft's free tool for web and Windows accessibility testing with guided assessments.
+- [axe-core](https://github.com/dequelabs/axe-core) — Open-source accessibility testing engine by Deque, the industry standard used by Chrome DevTools and Microsoft.
+- [Google Lighthouse](https://developer.chrome.com/docs/lighthouse/) — Built-in Chrome DevTools auditing for accessibility alongside performance, SEO, and best practices.
+- [Pa11y](https://pa11y.org/) — Command-line accessibility testing tool, ideal for CI/CD pipeline integration and automated workflows.
+- [TestMu AI Accessibility Testing](https://www.testmuai.com/accessibility-testing/) — Scans websites and native iOS and Android apps against WCAG 2.2, and adds accessibility checks to Selenium, Playwright and Cypress tests.
+- [WAVE](https://wave.webaim.org/) — Browser extension providing visual accessibility evaluation with issue icons overlaid on the page.
 
 ## Security Testing
 
@@ -109,9 +110,9 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 
 ## Related Awesome Lists
 
-- **[Awesome Testing](https://github.com/brandonhimpfen/awesome-testing)** – Tools and frameworks for all types of testing.
-- **[Awesome Test Automation](https://github.com/brandonhimpfen/awesome-test-automation)** – Curated list focused on test automation tools.
-- **[Awesome CI](https://github.com/brandonhimpfen/awesome-ci)** – Continuous Integration tools and platforms.
+- [Awesome Testing](https://github.com/awelist/awesome-testing) – Tools and frameworks for all types of testing.
+- [Awesome Test Automation](https://github.com/awelist/awesome-test-automation) – Curated list focused on test automation tools.
+- [Awesome CI](https://github.com/awelist/awesome-ci) – Continuous Integration tools and platforms.
 
 ## Contribute
 
